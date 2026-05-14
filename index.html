@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verificação de Idade | Face ID</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/src/style.css">
+  </head>
+  <body>
+    <div class="background-elements">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+    </div>
+
+    <div class="container">
+      <div class="glass-card">
+        <div class="header">
+          <h1>Verificação de Idade</h1>
+          <p>Posicione seu rosto na câmera para validação</p>
+        </div>
+        
+        <div class="video-container">
+          <video id="video" width="480" height="360" autoplay muted playsinline></video>
+          <canvas id="overlay"></canvas>
+          <div class="scanner-line"></div>
+        </div>
+
+        <div class="status-box">
+          <div id="status-icon" class="loading-spinner"></div>
+          <p id="status-text">Carregando modelos da IA...</p>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
